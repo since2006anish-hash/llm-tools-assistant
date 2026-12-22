@@ -45,7 +45,7 @@ agent = create_tool_calling_agent(
 )
 
 
-agent_executor = AgentExecutor(agent = agent, tools = [], verbose = True)
+agent_executor = AgentExecutor(agent = agent, tools = tools, verbose = True)
 query = input("What can I help you research?")
 raw_response = agent_executor.invoke({"query":"What is the capital of Nepal?"})
 
